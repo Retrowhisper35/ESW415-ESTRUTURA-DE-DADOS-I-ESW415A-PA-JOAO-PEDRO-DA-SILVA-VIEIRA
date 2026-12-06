@@ -5,11 +5,7 @@ Professor: Vinícius Martinez de Oliveira.
 
 Um editor de texto de terminal em que cada ação do usuário (inserir ou apagar um trecho) pode ser **desfeita** (Ctrl+Z) e **refeita** (Ctrl+Y). O histórico é guardado em **duas pilhas** (Desfazer e Refazer) implementadas à mão, só com **nós e ponteiros**, em Go.
 
-| Integrante | Matrícula |
-|---|---|
-| João Pedro da Silva Vieira | *(preencher)* |
-| Cauã Marques | *(preencher)* |
-| José Silva | *(preencher)* |
+**Integrantes:** João Pedro da Silva Vieira, Cauã Marques e José Silva.
 
 **Documentação:**
 [Requisitos Funcionais](docs/01-requisitos-funcionais.md) ·
