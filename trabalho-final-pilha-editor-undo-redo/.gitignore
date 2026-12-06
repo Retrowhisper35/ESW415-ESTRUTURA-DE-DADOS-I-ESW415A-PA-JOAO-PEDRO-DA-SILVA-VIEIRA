@@ -1,0 +1,9 @@
+# Executáveis gerados por "go build" dentro desta pasta
+/trabalho-final-pilha-editor-undo-redo
+/editor-undo-redo
+*.exe
+
+# Arquivos gerados pelos testes
+cobertura.out
+*.test
+*.prof
